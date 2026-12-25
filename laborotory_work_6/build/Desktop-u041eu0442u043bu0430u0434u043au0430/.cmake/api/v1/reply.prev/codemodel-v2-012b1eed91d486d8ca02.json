@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-ce629727cb96ebbe6c0c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "laborotory_work_6",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "laborotory_work_6::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-laborotory_work_6-Debug-b9a9cee769f50b6d778c.json",
+					"name" : "laborotory_work_6",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "laborotory_work_6_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-laborotory_work_6_autogen-Debug-88d0ba96395f929fe8dc.json",
+					"name" : "laborotory_work_6_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "laborotory_work_6_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-laborotory_work_6_autogen_timestamp_deps-Debug-b43b279201a3b444deb7.json",
+					"name" : "laborotory_work_6_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/QT CREATOR/laborotory_work_6/build/Desktop-u041eu0442u043bu0430u0434u043au0430",
+		"source" : "/home/user/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/QT CREATOR/laborotory_work_6"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
